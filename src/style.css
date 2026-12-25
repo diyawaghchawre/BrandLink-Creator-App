@@ -1,0 +1,185 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root{--bg:#f7f2eb;--surface:#fffdf9;--soft:#f0e9df;--ink:#29231f;--muted:#81766d;--faint:#a99d92;--line:#e3d8cc;--accent:#f07842;--accent-deep:#c95426;--accent-soft:#fff0e5;--success:#4caf78;--shadow:0 18px 45px rgba(61,40,24,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button,a{transition:.2s ease}button{cursor:pointer}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Space Grotesk",sans-serif}.app{min-height:100vh;background:var(--bg)}
+/* shell */
+.navbar{position:sticky;top:0;z-index:20;height:72px;background:rgba(20,19,17,.96);border-bottom:1px solid #322b26;backdrop-filter:blur(16px)}.nav-container{width:min(1180px,88%);height:100%;margin:auto;display:flex;align-items:center;gap:24px}.logo{display:flex;align-items:center;gap:10px;color:#fff8f1;text-decoration:none}.logo-icon{width:37px;height:37px;display:grid;place-items:center;background:#f3e7d9;border-radius:11px 11px 11px 4px}.brand-mark{width:27px;height:27px}.brand-mark-outline,.brand-mark-bridge{fill:none;stroke-linecap:round;stroke-linejoin:round}.brand-mark-outline{stroke-width:2.45}.brand-mark-outline--top{stroke:#24211e}.brand-mark-outline--bottom{stroke:#bd7441}.brand-mark-bridge{stroke:#f07842;stroke-width:2.2}.brand-mark-accent{fill:#f07842;stroke:#24211e;stroke-width:1.15}.logo-wordmark{font:700 20px "Space Grotesk",sans-serif}.nav-links{display:flex;align-items:center;gap:27px;margin-left:auto}.nav-links button{padding:0;border:0;background:transparent;color:#c9c0b7;font-size:13px;font-weight:600}.nav-links button:hover{color:#f28a4b}.nav-buttons{display:flex;align-items:center;gap:9px}.theme-btn,.login-btn,.signup-btn{border-radius:8px;font-size:12px;font-weight:700;text-decoration:none}.theme-btn{width:37px;height:37px;border:1px solid #4c4037;background:#211d1a;color:#f3e9df}.login-btn{padding:10px 15px;border:1px solid #4c4037;background:#211d1a;color:#f3e9df}.signup-btn{padding:10px 15px;border:1px solid var(--accent);background:var(--accent);color:#fff}.signup-btn:hover,.auth-btn:hover,.apply-btn:hover,.create-btn:hover{background:var(--accent-deep)}.menu-btn{display:none;width:40px;height:38px;flex-direction:column;justify-content:center;align-items:center;gap:4px;border:1px solid #4c4037;border-radius:8px;background:#211d1a}.menu-btn span{width:18px;height:2px;border-radius:2px;background:#f3e9df}.page-label{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:1.5px}
+/* home */
+.brandlink-hero{min-height:550px;position:relative;overflow:hidden;display:flex;align-items:center;isolation:isolate;background:#171614}.hero-overlay{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#11110f 0%,rgba(17,17,15,.94) 38%,rgba(17,17,15,.48) 72%,rgba(17,17,15,.15))}.hero-content-new{width:min(1180px,88%);margin:auto;padding:66px 0;position:relative;z-index:2}.hero-content-new h1{max-width:610px;margin:17px 0 14px;color:#fff9f2;font-size:clamp(42px,5.2vw,68px);line-height:1.02;letter-spacing:-2.8px}.hero-content-new h1 span{color:#f28a4b}.hero-content-new p{max-width:470px;color:#cfc5bb;font-size:15px;line-height:1.65}.hero-search{width:min(440px,100%);height:54px;margin-top:24px;display:flex;align-items:center;padding-left:17px;overflow:hidden;border-radius:28px;background:#fffaf3;box-shadow:0 14px 30px rgba(0,0,0,.18)}.hero-search>span{color:#77716a;font-size:24px}.hero-search input{min-width:0;flex:1;padding:0 10px;border:0;outline:0;background:transparent;color:var(--ink);font-size:13px}.hero-search button{width:52px;height:52px;border:0;border-radius:50%;background:var(--accent);color:#fff;font-size:23px}.hero-actions{display:flex;gap:10px;margin-top:16px}.hero-explore-btn,.hero-campaign-btn{padding:12px 18px;border-radius:24px;font-size:12px;font-weight:700}.hero-explore-btn{border:0;background:var(--accent);color:#fff}.hero-campaign-btn{border:1px solid #65584f;background:rgba(255,255,255,.06);color:#fff8f1}.hero-creator-image{position:absolute;right:-2%;bottom:-14%;width:min(55%,740px);max-height:125%;object-fit:contain;object-position:bottom;z-index:1;opacity:.95}.hero-floating-text{position:absolute;right:10%;top:28%;z-index:3;display:flex;flex-direction:column;transform:rotate(-7deg);text-align:center}.hero-floating-text span{color:#fff5e9;font-family:cursive;font-size:27px;line-height:1.02}.hero-floating-text span:nth-child(2){margin-left:18px}.hero-floating-text span:nth-child(3){margin-left:42px;color:var(--accent)}.hero-floating-text small{margin-left:80px;color:var(--accent)}.popular-categories{display:flex;align-items:center;gap:30px;padding:21px max(6%,calc((100% - 1180px)/2));background:#ede5da}.popular-title{font:600 14px "Space Grotesk",sans-serif;white-space:nowrap}.category-pills{display:flex;flex-wrap:wrap;gap:8px}.category-pills button{padding:8px 12px;border:1px solid #d8cabc;border-radius:18px;background:#f7f0e8;color:#62584f;font-size:11px}.home-stats-new{width:min(980px,88%);margin:34px auto 54px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:15px;background:var(--surface);box-shadow:var(--shadow)}.home-stats-new div{padding:21px 14px;text-align:center;border-right:1px solid var(--line)}.home-stats-new div:last-child{border:0}.home-stats-new strong{display:block;color:var(--accent);font:700 25px "Space Grotesk",sans-serif}.home-stats-new span{display:block;margin-top:4px;color:var(--muted);font-size:11px}.how-section-new,.about-section-new{width:min(1100px,88%);margin:0 auto}.how-section-new{padding:0 0 55px}.section-heading-new{max-width:570px;margin:auto;text-align:center}.section-heading-new>span,.about-section-new>span{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:1.5px}.section-heading-new h2,.about-section-new h2{margin-top:8px;color:var(--ink);font-size:36px;line-height:1.08}.section-heading-new em{color:var(--accent);font-style:normal}.section-heading-new p,.about-section-new p{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.6}.steps-new{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.step-new{padding:23px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}.step-new>span{color:var(--accent);font:700 12px "Space Grotesk",sans-serif}.step-new h3{margin-top:13px;font-size:18px}.step-new p{margin-top:7px;color:var(--muted);font-size:12px;line-height:1.6}.about-section-new{margin-top:10px;padding:48px max(7%,35px);border-radius:18px 18px 0 0;background:#1d1a17;text-align:center}.about-section-new h2{color:#fff8f1}.about-section-new p{max-width:550px;margin-left:auto;margin-right:auto;color:#bdb1a7}.about-section-new button{margin-top:20px;padding:12px 18px;border:0;border-radius:22px;background:var(--accent);color:#fff;font-size:12px;font-weight:700}
+/* discovery */
+.creators-page,.campaigns-page{width:min(1180px,88%);margin:45px auto 70px}.creators-header,.campaigns-header{max-width:650px;margin:auto;text-align:center}.creators-header h1,.campaigns-header h1{margin-top:10px;color:var(--ink);font-size:38px;line-height:1.1}.creators-header p,.campaigns-header p{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.6}.creator-search{max-width:700px;height:55px;margin:26px auto 18px;padding:5px;display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow)}.creator-search span{padding:0 12px}.creator-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--ink);font-size:13px}.creator-search button{height:43px;padding:0 18px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-size:12px;font-weight:700}.creator-filters,.campaign-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:26px}.creator-filters button,.campaign-filters button{padding:8px 14px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--muted);font-size:12px}.creator-filters .active-filter,.campaign-filters .active-filter{border-color:var(--accent);background:var(--accent);color:#fff}.creators-grid,.campaigns-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.creator-card,.campaign-item{overflow:hidden;border:1px solid var(--line);border-radius:15px;background:var(--surface);box-shadow:var(--shadow)}.creator-card:hover,.campaign-item:hover{transform:translateY(-4px);border-color:rgba(240,120,66,.55)}.creator-photo{height:215px;position:relative;overflow:hidden}.creator-photo img{width:100%;height:100%;display:block;object-fit:cover}.verified-badge{position:absolute;top:12px;right:12px;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;background:var(--accent);color:#fff;font-size:12px}.creator-card-content{padding:16px}.creator-name-row{display:flex;justify-content:space-between;gap:10px}.creator-name-row h3{font-size:17px}.creator-name-row p{margin-top:4px;color:var(--muted);font-size:12px}.rating{color:#d88a2d;font-size:12px;font-weight:700;white-space:nowrap}.creator-location{margin-top:12px;color:var(--muted);font-size:12px}.creator-stats{display:grid;grid-template-columns:1fr 1fr;margin-top:14px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.creator-stats div{text-align:center}.creator-stats div:first-child{border-right:1px solid var(--line)}.creator-stats strong{display:block;font-size:14px}.creator-stats span{display:block;margin-top:3px;color:var(--faint);font-size:10px}.profile-btn,.campaign-view-btn{width:100%;margin-top:13px;padding:10px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent);font-size:12px;font-weight:700}.profile-btn:hover,.campaign-view-btn:hover{background:var(--accent);color:#fff}.campaign-item{padding:20px}.campaign-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.campaign-category{display:inline-block;padding:6px 10px;border-radius:15px;background:var(--accent-soft);color:var(--accent-deep);font-size:10px;font-weight:700}.open-status{color:var(--success);font-size:11px;font-weight:700}.campaign-item h3{margin-top:16px;font-size:18px}.campaign-description{margin-top:8px;min-height:39px;color:var(--muted);font-size:12px;line-height:1.6}.campaign-details{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:16px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.campaign-details div{display:flex;flex-direction:column;gap:4px}.campaign-details span{color:var(--faint);font-size:10px}.campaign-details strong{color:var(--ink);font-size:12px}
+/* profile/detail */
+.creator-profile-page,.campaign-details-page,.booking-page,.payment-page,.dashboard-page,.create-campaign-page{min-height:calc(100vh - 72px);background:var(--bg);padding:48px 0 75px}.profile-cover{height:205px;background:linear-gradient(120deg,#d56f3b,#f1c18f 48%,#30241d)}.profile-container,.campaign-details-container{width:min(1100px,88%);margin:-65px auto 0;position:relative}.profile-header{display:flex;align-items:flex-end;gap:23px}.profile-avatar{width:145px;height:145px;border:6px solid var(--surface);border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}.profile-main-info{flex:1;padding-bottom:8px}.profile-name-row{display:flex;align-items:center;justify-content:space-between;gap:18px}.profile-name-row h1{color:var(--ink);font-size:31px}.profile-name-row h1 span{display:inline-grid;width:20px;height:20px;margin-left:4px;place-items:center;border-radius:50%;background:var(--accent);color:#fff;font-size:11px;vertical-align:middle}.profile-name-row p,.profile-location{margin-top:5px;color:var(--muted);font-size:13px}.profile-availability{margin-left:8px;color:var(--success);font-size:11px;font-weight:700}.profile-location span{color:var(--faint)}.social-links{display:flex;gap:8px;margin-top:12px}.social-links a{padding:6px 10px;border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--accent-deep);font-size:11px;font-weight:700;text-decoration:none}.collaborate-btn,.apply-btn{padding:12px 18px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-size:12px;font-weight:700}.profile-grid,.campaign-detail-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:20px;margin-top:35px}.profile-left,.profile-right,.campaign-detail-main,.campaign-detail-sidebar{display:flex;flex-direction:column;gap:17px}.profile-section,.profile-stats-card,.profile-info-card,.profile-cta,.detail-card,.apply-card,.brand-card{padding:23px;border:1px solid var(--line);border-radius:15px;background:var(--surface);box-shadow:var(--shadow)}.profile-section h2,.profile-info-card h2,.detail-card h2,.brand-card h3{color:var(--ink);font-size:18px}.profile-section>p,.detail-card p{margin-top:11px;color:var(--muted);font-size:13px;line-height:1.7}.skill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.skill-list span{padding:7px 10px;border-radius:16px;background:var(--accent-soft);color:var(--accent-deep);font-size:11px;font-weight:700}.portfolio-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:15px}.portfolio-grid img{width:100%;height:130px;border-radius:9px;object-fit:cover}.service-list{display:flex;flex-direction:column;gap:9px;margin-top:15px}.service-card{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:13px;border:1px solid var(--line);border-radius:9px}.service-card h3{font-size:13px}.service-card p{margin-top:3px;color:var(--muted);font-size:11px}.service-card strong{color:var(--accent-deep);font-size:13px;white-space:nowrap}.profile-stats-card{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}.profile-stats-card div:not(:last-child){border-right:1px solid var(--line)}.profile-stats-card strong{display:block;color:var(--ink);font:700 18px "Space Grotesk",sans-serif}.profile-stats-card span{display:block;margin-top:4px;color:var(--faint);font-size:10px}.profile-info-card{display:flex;flex-direction:column;gap:15px}.profile-info-card div{display:flex;justify-content:space-between;gap:12px}.profile-info-card span{color:var(--faint);font-size:11px}.profile-info-card strong{color:var(--ink);font-size:11px;text-align:right}.available{color:var(--success)!important}.profile-cta{background:#1e1a17;border-color:#1e1a17;color:#fff}.profile-cta h3{font-size:17px}.profile-cta p{margin:7px 0 17px;color:#c9bdb2;font-size:12px;line-height:1.5}.profile-cta .collaborate-btn{width:100%;background:#fff;color:var(--accent-deep)}.campaign-banner{height:240px;position:relative;overflow:hidden;border-radius:16px;margin-bottom:25px}.campaign-banner img{width:100%;height:100%;object-fit:cover}.campaign-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,14,12,.72),transparent 72%)}.campaign-banner-overlay{position:absolute;left:28px;bottom:25px;z-index:1;color:#fff}.campaign-banner-overlay span{display:block;color:#ffc29e;font-size:10px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}.campaign-banner-overlay strong{display:block;margin-top:7px;font:600 24px "Space Grotesk",sans-serif}.campaign-detail-header{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}.campaign-detail-header h1{margin-top:12px;color:var(--ink);font-size:38px}.campaign-detail-header p{margin-top:7px;color:var(--muted);font-size:13px}.campaign-detail-header p span{color:var(--faint)}.campaign-detail-header .open-status{margin-top:8px}.requirements-list{margin:15px 0 0;padding-left:20px}.requirements-list li{margin-bottom:9px;color:var(--muted);font-size:13px}.benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.benefits-grid div{display:flex;flex-direction:column;gap:4px;padding:14px;border:1px solid var(--line);border-radius:9px}.benefits-grid strong{color:var(--accent-deep);font-size:15px}.benefits-grid span{color:var(--faint);font-size:10px}.apply-card{border-top:3px solid var(--accent)}.apply-card>span,.booking-summary>span,.payment-summary>span{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:1px}.apply-card h2{margin-top:8px;color:var(--ink);font-size:29px}.apply-card p{margin-top:7px;color:var(--muted);font-size:12px}.apply-card .apply-btn{width:100%;margin-top:19px}.apply-card small{display:block;margin-top:10px;text-align:center;color:var(--faint);font-size:10px}.brand-info{display:flex;align-items:center;gap:11px;margin-top:17px}.brand-logo,.campaign-icon,.dashboard-avatar{display:grid;place-items:center;border-radius:10px;background:var(--accent-soft);color:var(--accent-deep);font-weight:800}.brand-logo{width:44px;height:44px}.brand-info div:last-child{display:flex;flex-direction:column;gap:4px}.brand-info span{color:var(--faint);font-size:11px}.brand-stats{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;padding-top:15px;border-top:1px solid var(--line);text-align:center}.brand-stats div:first-child{border-right:1px solid var(--line)}.brand-stats strong{display:block;font-size:14px}.brand-stats span{display:block;margin-top:3px;color:var(--faint);font-size:10px}
+/* forms */
+.auth-page{min-height:calc(100vh - 72px);display:grid;grid-template-columns:1fr 1fr;background:var(--bg)}.auth-left{padding:65px 9%;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#eee1d5,#f7f2eb)}.auth-brand{display:flex;align-items:center;gap:9px;margin-bottom:55px;font:700 21px "Space Grotesk",sans-serif}.auth-content h1{max-width:470px;margin-top:18px;color:var(--ink);font-size:48px;line-height:1.05}.auth-content h1 span{color:var(--accent)}.auth-content p{max-width:450px;margin-top:18px;color:var(--muted);font-size:15px;line-height:1.65}.auth-features{display:flex;gap:35px;margin-top:34px}.auth-features strong{display:block;color:var(--ink);font:700 22px "Space Grotesk",sans-serif}.auth-features span{display:block;margin-top:4px;color:var(--muted);font-size:11px}.auth-right{display:flex;align-items:center;justify-content:center;padding:40px 8%}.login-card{width:100%;max-width:430px;padding:32px;border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:var(--shadow)}.login-heading h2{color:var(--ink);font-size:26px}.login-heading p{margin-top:6px;color:var(--muted);font-size:13px}.form-group{margin-top:19px}.form-group label{display:block;margin-bottom:7px;color:var(--ink);font-size:12px;font-weight:700}.form-group input,.form-group select,.form-group textarea,.booking-form-card select,.booking-form-card textarea,.booking-form-card input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;outline:0;background:var(--surface);color:var(--ink);font-size:13px}.form-group input,.form-group select{height:46px}.form-group textarea{resize:vertical}.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(240,120,66,.1)}.login-options{display:flex;justify-content:space-between;gap:12px;margin-top:14px;color:var(--muted);font-size:11px}.login-options label{display:flex;align-items:center;gap:5px}.login-options a,.signup-text a{color:var(--accent-deep);font-weight:700;text-decoration:none}.auth-btn,.pay-btn{width:100%;height:48px;margin-top:22px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;font-weight:700}.auth-divider{display:flex;align-items:center;gap:10px;margin:22px 0}.auth-divider:before,.auth-divider:after{content:"";flex:1;height:1px;background:var(--line)}.auth-divider span{color:var(--faint);font-size:10px}.signup-text{color:var(--muted);text-align:center;font-size:12px}.role-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}.role-card{min-height:68px;display:flex;align-items:center;gap:8px;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.role-card:has(input:checked){border-color:var(--accent);background:var(--accent-soft)}.role-card strong{font-size:12px}.role-card span{display:block;margin-top:3px;color:var(--muted);font-size:10px}.booking-container,.payment-container,.create-campaign-container,.dashboard-container{width:min(1100px,88%);margin:auto}.booking-heading,.payment-heading,.create-campaign-heading{max-width:650px;margin:auto;text-align:center}.booking-heading h1,.payment-heading h1,.create-campaign-heading h1{margin-top:9px;color:var(--ink);font-size:36px}.booking-heading p,.payment-heading p,.create-campaign-heading p{margin-top:8px;color:var(--muted);font-size:13px}.booking-grid,.payment-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;margin-top:32px}.booking-form-card,.booking-summary,.payment-method-card,.payment-summary,.campaign-form-card{padding:25px;border:1px solid var(--line);border-radius:15px;background:var(--surface);box-shadow:var(--shadow)}.booking-form-card h2,.payment-method-card h2{color:var(--ink);font-size:18px}.booking-form-card select,.booking-form-card textarea,.booking-form-card input{display:block;margin-top:7px}.booking-summary h2,.payment-summary h2{margin-top:9px;color:var(--ink);font-size:21px}.summary-row,.payment-row{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid var(--line)}.summary-row:first-of-type{margin-top:18px}.summary-row span,.payment-row span{color:var(--faint);font-size:11px}.summary-row strong,.payment-row strong{color:var(--ink);font-size:11px;text-align:right}.booking-summary>p,.secure-text{margin-top:18px;color:var(--muted);font-size:11px;line-height:1.6}.payment-methods{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:17px}.payment-option{padding:11px 7px;border:1px solid var(--line);border-radius:8px;text-align:center;color:var(--muted);font-size:11px}.payment-option:has(input:checked){border-color:var(--accent);color:var(--accent-deep);background:var(--accent-soft)}.payment-option input{width:auto;margin-right:5px}.payment-method-card .form-group input{margin-top:7px}.payment-creator{display:flex;align-items:center;gap:10px;margin:18px 0;padding:12px;border-radius:9px;background:var(--soft)}.payment-avatar{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);font-size:12px;font-weight:800}.payment-creator div:last-child{display:flex;flex-direction:column;gap:3px}.payment-creator strong{font-size:12px}.payment-creator span{color:var(--muted);font-size:10px}.payment-row.total{border:0;padding-top:17px}.payment-row.total strong{color:var(--accent-deep);font-size:17px}.campaign-form-card{max-width:850px;margin:30px auto 0}.form-section{padding-bottom:25px;margin-bottom:25px;border-bottom:1px solid var(--line)}.form-section:last-of-type{border:0;margin-bottom:0;padding-bottom:0}.form-section h2{color:var(--ink);font-size:18px}.form-section>p{margin-top:5px;color:var(--muted);font-size:11px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}.campaign-form-actions{display:flex;justify-content:flex-end;gap:10px}.cancel-btn,.create-btn{padding:11px 17px;border-radius:8px;font-size:12px;font-weight:700}.cancel-btn{border:1px solid var(--line);background:transparent;color:var(--muted)}.create-btn{border:0;background:var(--accent);color:#fff}
+/* dashboards */
+.dashboard-header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px}.dashboard-header h1{margin-top:8px;color:var(--ink);font-size:31px}.dashboard-header p{margin-top:6px;color:var(--muted);font-size:13px}.dashboard-action{padding:11px 16px;border:0;border-radius:8px;background:var(--accent);color:#fff;font-size:12px;font-weight:700}.dashboard-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:25px}.dashboard-stat,.dashboard-card,.dashboard-profile-card{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}.dashboard-stat span{color:var(--muted);font-size:11px}.dashboard-stat strong{display:block;margin-top:8px;color:var(--ink);font:700 24px "Space Grotesk",sans-serif}.dashboard-stat small{display:block;margin-top:5px;color:var(--success);font-size:10px}.dashboard-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:18px;margin-top:18px}.dashboard-main,.dashboard-sidebar{display:flex;flex-direction:column;gap:18px}.dashboard-card-heading{display:flex;justify-content:space-between;align-items:center}.dashboard-card-heading h2,.quick-card h2{color:var(--ink);font-size:17px}.dashboard-card-heading button{border:0;background:transparent;color:var(--accent);font-size:11px;font-weight:700}.dashboard-campaign,.application-row{display:flex;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}.dashboard-campaign:last-child,.application-row:last-child{border:0}.campaign-icon{width:41px;height:41px;flex-shrink:0;font-size:11px}.dashboard-campaign-info{flex:1}.dashboard-campaign-info h3,.application-row strong{color:var(--ink);font-size:12px}.dashboard-campaign-info p,.application-row span:not(.application-pending):not(.application-accepted){margin-top:4px;color:var(--muted);font-size:10px}.dashboard-status{display:flex;flex-direction:column;align-items:flex-end;gap:4px}.dashboard-status span{color:var(--success);font-size:10px;font-weight:700}.dashboard-status strong{color:var(--ink);font-size:12px}.application-row{justify-content:space-between}.application-row div{display:flex;flex-direction:column;gap:4px}.application-pending,.application-accepted{padding:5px 8px;border-radius:14px;font-size:9px;font-weight:700}.application-pending{background:#fff3d9;color:#aa771c}.application-accepted{background:#e5f6ec;color:#308b58}.dashboard-profile-card{text-align:center}.dashboard-avatar{width:62px;height:62px;margin:auto;border-radius:50%;font-size:16px}.dashboard-profile-card h3{margin-top:10px;color:var(--ink);font-size:16px}.dashboard-profile-card>p{margin-top:4px;color:var(--muted);font-size:11px}.profile-completion{margin-top:18px;text-align:left}.profile-completion>div:first-child{display:flex;justify-content:space-between}.profile-completion span,.profile-completion strong{color:var(--muted);font-size:10px}.progress-bar{height:6px;margin-top:7px;overflow:hidden;border-radius:5px;background:var(--soft)}.progress-bar div{width:85%;height:100%;border-radius:inherit;background:var(--accent)}.dashboard-profile-card>button{width:100%;margin-top:16px;padding:9px;border:1px solid var(--accent);border-radius:8px;background:transparent;color:var(--accent);font-size:11px;font-weight:700}.quick-card{display:flex;flex-direction:column;gap:8px}.quick-card button{padding:10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--muted);text-align:left;font-size:11px}.quick-card button:hover{border-color:var(--accent);color:var(--accent)}
+/* dark mode */
+.dark-mode{--bg:#141311;--surface:#211e1a;--soft:#2b2520;--ink:#fff8f1;--muted:#b9a99d;--faint:#897b70;--line:#3a3029;--accent-soft:#32241c;--shadow:0 18px 45px rgba(0,0,0,.18)}.dark-mode .popular-categories{background:#1b1916}.dark-mode .popular-title{color:#eee2d7}.dark-mode .category-pills button{border-color:#4a3d33;background:#211d1a;color:#cdbfb4}.dark-mode .auth-left{background:linear-gradient(135deg,#211d1a,#141311)}.dark-mode .auth-brand{color:var(--ink)}.dark-mode .profile-cover{background:linear-gradient(120deg,#6e3522,#b86b3d 48%,#211914)}.dark-mode .profile-avatar{border-color:var(--surface)}.dark-mode .profile-cta,.dark-mode .about-section-new{background:#1d1a17}.dark-mode .form-group input,.dark-mode .form-group select,.dark-mode .form-group textarea,.dark-mode .booking-form-card select,.dark-mode .booking-form-card textarea,.dark-mode .booking-form-card input{border-color:#514238;background:#211d1a;color:var(--ink)}.dark-mode .role-card{border-color:#514238;background:#211d1a}.dark-mode .role-card:has(input:checked),.dark-mode .payment-option:has(input:checked){background:#32241c}
+.dashboard-card-subtitle{margin-top:5px;color:var(--muted);font-size:11px}.performance-total{color:var(--success);font-size:13px}.performance-chart{height:120px;margin-top:20px;display:flex;align-items:flex-end;gap:10px;padding:0 8px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(to top,transparent 0,transparent 29px,rgba(128,110,95,.12) 30px)}.performance-chart span{flex:1;min-width:12px;border-radius:5px 5px 0 0;background:linear-gradient(to top,var(--accent-deep),var(--accent));}.chart-labels{display:flex;justify-content:space-between;margin-top:7px;color:var(--faint);font-size:10px}.recommended-card{gap:12px}.recommended-creator{display:flex;align-items:center;gap:9px;padding-top:11px;border-top:1px solid var(--line)}.recommend-avatar{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--accent-soft);color:var(--accent-deep);font-size:10px;font-weight:800}.recommended-creator div{display:flex;flex-direction:column;gap:3px;flex:1}.recommended-creator strong{color:var(--ink);font-size:11px}.recommended-creator span{color:var(--muted);font-size:9px}.recommended-creator b{color:#d88a2d;font-size:11px}
+@media(max-width:950px){.nav-links{gap:16px}.hero-creator-image{right:-13%;width:63%;opacity:.7}.creators-grid,.campaigns-grid{grid-template-columns:repeat(2,1fr)}.profile-grid,.campaign-detail-grid,.dashboard-grid{grid-template-columns:1fr}.dashboard-sidebar{display:grid;grid-template-columns:1fr 1fr;align-items:start}.dashboard-stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.nav-container{width:90%}.nav-buttons{display:none}.menu-btn{display:flex}.nav-links{position:absolute;top:72px;left:0;width:100%;display:none;flex-direction:column;align-items:flex-start;gap:18px;padding:20px 7%;background:#191714;border-bottom:1px solid #3a3029}.nav-links.active{display:flex}.brandlink-hero{min-height:590px}.hero-content-new{padding-top:52px;align-self:flex-start}.hero-content-new h1{font-size:45px}.hero-creator-image{right:-23%;bottom:-5%;width:95%;opacity:.48}.hero-floating-text{right:8%;top:47%;transform:scale(.8) rotate(-7deg)}.popular-categories{display:block;padding:19px 6%}.category-pills{margin-top:11px}.home-stats-new{grid-template-columns:repeat(2,1fr)}.home-stats-new div:nth-child(2){border-right:0}.home-stats-new div:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps-new,.creators-grid,.campaigns-grid{grid-template-columns:1fr}.about-section-new,.how-section-new,.creators-page,.campaigns-page,.booking-container,.payment-container,.dashboard-container,.create-campaign-container,.campaign-details-container,.profile-container{width:90%}.section-heading-new h2,.about-section-new h2{font-size:30px}.profile-header{flex-direction:column;align-items:flex-start}.profile-main-info{width:100%}.profile-name-row{flex-direction:column;align-items:flex-start}.profile-name-row .collaborate-btn{width:100%}.portfolio-grid{grid-template-columns:repeat(2,1fr)}.campaign-banner{height:190px}.campaign-detail-header{flex-direction:column}.campaign-detail-header h1{font-size:31px}.dashboard-header{align-items:flex-start;flex-direction:column}.dashboard-action{width:100%}.dashboard-sidebar{display:flex}.auth-page{grid-template-columns:1fr}.auth-left{min-height:400px;padding:48px 8%}.auth-brand{margin-bottom:35px}.auth-content h1{font-size:40px}.auth-right{padding:25px 6%}.login-card{padding:25px 21px}.booking-grid,.payment-grid{grid-template-columns:1fr}.form-row,.role-options{grid-template-columns:1fr}.campaign-form-actions{flex-direction:column-reverse}.cancel-btn,.create-btn{width:100%}}
+@media(max-width:450px){.hero-actions{flex-direction:column}.hero-explore-btn,.hero-campaign-btn{width:100%}.hero-content-new h1{font-size:39px}.profile-avatar{width:112px;height:112px}.social-links{flex-wrap:wrap}.profile-section,.profile-stats-card,.profile-info-card,.profile-cta,.detail-card,.apply-card,.brand-card,.campaign-form-card,.dashboard-card,.dashboard-profile-card{padding:18px}.dashboard-stats{grid-template-columns:1fr}.dashboard-status{display:none}.payment-methods{grid-template-columns:1fr}.campaign-banner-overlay{left:18px;bottom:18px}.campaign-banner-overlay strong{font-size:19px}}
+
+.navbar { display: block !important; visibility: visible !important; opacity: 1; position: sticky; z-index: 1000; }
+.nav-container { display: flex !important; visibility: visible !important; }
+
+/* Home layout: full-bleed creator visual with content layered above it. */
+.brandlink-hero {
+	min-height: 640px;
+}
+.hero-creator-image {
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	max-height: none;
+	object-fit: cover;
+	object-position: center;
+	opacity: 1;
+	z-index: 0;
+}
+.hero-overlay {
+	z-index: 1;
+	background: linear-gradient(90deg, rgba(15,15,13,.96) 0%, rgba(15,15,13,.82) 40%, rgba(15,15,13,.34) 76%, rgba(15,15,13,.16) 100%);
+}
+.hero-content-new {
+	width: min(1180px, 88%);
+	margin-left: max(6%, calc((100% - 1180px) / 2));
+	margin-right: 0;
+}
+.nav-container {
+	position: relative;
+}
+@media (min-width: 701px) {
+	.nav-links {
+		position: absolute;
+		left: 50%;
+		margin-left: 0;
+		transform: translateX(-50%);
+	}
+	.nav-buttons {
+		margin-left: auto;
+	}
+}
+@media (max-width: 700px) {
+	.brandlink-hero {
+		min-height: 590px;
+	}
+	.hero-creator-image {
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-position: center;
+		opacity: .52;
+	}
+	.hero-content-new {
+		width: 90%;
+		margin: 0 auto;
+	}
+}
+
+/* Theme contrast fixes */
+.app:not(.dark-mode) .navbar {
+	background: rgba(255, 255, 255, .96);
+	border-bottom-color: #eee5dc;
+}
+.app:not(.dark-mode) .logo {
+	color: #24211e;
+}
+.app:not(.dark-mode) .nav-links button {
+	color: #5b514a;
+}
+.app:not(.dark-mode) .nav-links button:hover {
+	color: #f07842;
+}
+.app:not(.dark-mode) .theme-btn,
+.app:not(.dark-mode) .login-btn {
+	background: #fff;
+	border-color: #ded2c8;
+	color: #5a5049;
+}
+.app:not(.dark-mode) .menu-btn {
+	background: #fff;
+	border-color: #ded2c8;
+}
+.app:not(.dark-mode) .menu-btn span {
+	background: #37302a;
+}
+
+.dark-mode .creator-name-row h3,
+.dark-mode .creator-stats strong,
+.dark-mode .campaign-item h3,
+.dark-mode .campaign-details strong,
+.dark-mode .campaign-detail-header h1,
+.dark-mode .detail-card h2,
+.dark-mode .brand-card h3,
+.dark-mode .apply-card h2,
+.dark-mode .booking-heading h1,
+.dark-mode .payment-heading h1,
+.dark-mode .create-campaign-heading h1,
+.dark-mode .form-section h2,
+.dark-mode .dashboard-header h1,
+.dark-mode .dashboard-stat strong,
+.dark-mode .dashboard-card-heading h2,
+.dark-mode .quick-card h2,
+.dark-mode .dashboard-profile-card h3,
+.dark-mode .dashboard-campaign-info h3,
+.dark-mode .application-row strong {
+	color: #fff8f1;
+}
+.dark-mode .creator-location,
+.dark-mode .creator-name-row p,
+.dark-mode .campaign-description,
+.dark-mode .campaign-details span,
+.dark-mode .creators-header p,
+.dark-mode .campaigns-header p,
+.dark-mode .detail-card p,
+.dark-mode .requirements-list li,
+.dark-mode .dashboard-header p,
+.dark-mode .dashboard-stat span,
+.dark-mode .dashboard-campaign-info p,
+.dark-mode .application-row span:not(.application-pending):not(.application-accepted),
+.dark-mode .form-section > p {
+	color: #b9a99d;
+}
+.dark-mode .profile-btn,
+.dark-mode .campaign-view-btn,
+.dark-mode .creator-filters button,
+.dark-mode .campaign-filters button {
+	background: #211d1a;
+	border-color: #514238;
+	color: #ffad7f;
+}
+.dark-mode .profile-btn:hover,
+.dark-mode .campaign-view-btn:hover {
+	background: #f07842;
+	color: #fff;
+}
+.dark-mode .creator-search,
+.dark-mode .search-box,
+.dark-mode .creator-card,
+.dark-mode .campaign-item,
+.dark-mode .detail-card,
+.dark-mode .apply-card,
+.dark-mode .brand-card,
+.dark-mode .dashboard-stat,
+.dark-mode .dashboard-card,
+.dark-mode .dashboard-profile-card,
+.dark-mode .profile-section,
+.dark-mode .profile-stats-card,
+.dark-mode .profile-info-card {
+	background: #211e1a;
+	border-color: #3a3029;
+}
+.dark-mode .creator-filters .active-filter,
+.dark-mode .campaign-filters .active-filter {
+	background: #f07842;
+	border-color: #f07842;
+	color: #fff;
+}
+@media (max-width: 700px) {
+	.app:not(.dark-mode) .nav-links {
+		background: #fff;
+		border-bottom-color: #eee5dc;
+	}
+}
